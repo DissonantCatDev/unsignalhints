@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hint Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true"></div>
+
+    <main class="layout">
+      <section class="panel" aria-label="Hints panel">
+        <p class="eyebrow">Unsignal Puzzle Assistant</p>
+        <h1>Unlock your hints</h1>
+        <p class="rules" id="rulesMessage">Quick rules:</p>
+        <p>Type the puzzle code (example: Puzzle 1.1).</p>
+        <p>
+          If you refresh the page, progress resets and you get a 1 minute
+          penalty.
+        </p>
+
+        <div class="input-row">
+          <input
+            id="puzzleInput"
+            type="text"
+            placeholder="Puzzle 1.1"
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Puzzle code"
+          />
+          <button id="startButton" type="button">Start</button>
+        </div>
+
+        <p
+          class="status"
+          id="statusMessage"
+          role="status"
+          aria-live="polite"
+        ></p>
+
+        <section class="timers" aria-label="Hint timers">
+          <article class="timer-card" data-level="1">
+            <header>
+              <h2>Hint 1</h2>
+              <span class="chip">1:00</span>
+            </header>
+            <p class="countdown" id="countdown1">--:--</p>
+            <button class="hint-button" id="hintBtn1" type="button" disabled>
+              Show hint 1
+            </button>
+            <p class="hint-text" id="hint1"></p>
+          </article>
+
+          <article class="timer-card" data-level="2">
+            <header>
+              <h2>Hint 2</h2>
+              <span class="chip">3:00</span>
+            </header>
+            <p class="countdown" id="countdown2">--:--</p>
+            <button class="hint-button" id="hintBtn2" type="button" disabled>
+              Show hint 2
+            </button>
+            <p class="hint-text" id="hint2"></p>
+          </article>
+
+          <article class="timer-card" data-level="3">
+            <header>
+              <h2>Hint 3</h2>
+              <span class="chip">5:00</span>
+            </header>
+            <p class="countdown" id="countdown3">--:--</p>
+            <button class="hint-button" id="hintBtn3" type="button" disabled>
+              Show hint 3
+            </button>
+            <p class="hint-text" id="hint3"></p>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
